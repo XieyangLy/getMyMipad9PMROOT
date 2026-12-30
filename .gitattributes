@@ -1,0 +1,6 @@
+# 文本文件统一 LF（跨平台一致性）
+* text=auto eol=lf
+
+# 二进制产物不做换行符与文本转换
+*.apk binary
+*.idsig binary

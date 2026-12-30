@@ -1,0 +1,21 @@
+# 构建中间产物与本地产物，不要进仓库
+*.idsig
+*.apk.idsig
+build/
+
+# 密钥（绝对不要入库）
+*.keystore
+*.jks
+*.p12
+*.pem
+*.key
+id_rsa*
+id_ed25519*
+
+# 系统 / 编辑器垃圾
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.log

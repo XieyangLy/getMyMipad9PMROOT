@@ -1,0 +1,4 @@
+# SHA-256 校验值 · 用 `sha256sum -c CHECKSUMS.txt` 校验
+
+72ad3b4b7cf77a1c4924496c9ac420e7292449b6d63285a3f0c386be20b91b7b  RootOneTap.apk
+6e273ab0e991c4e79bc8b1bbb9b9dd739ccac1a8712a541a214078886b7b790f  third_party/Shizuku-13.6.0.r1086.apk
